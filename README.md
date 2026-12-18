@@ -36,7 +36,6 @@ cd C:\pw24
 E installare tutte le dipendenze indicate in `requirements.txt`:
 
 ```bash
-python -m pip install --upgrade pip
 python -m pip install -r requirements.txt
 ```
 ### Avviare la mini-dashboard
