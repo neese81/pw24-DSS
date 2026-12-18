@@ -38,10 +38,11 @@ E installare tutte le dipendenze indicate in `requirements.txt`:
 ```bash
 python -m pip install --upgrade pip
 python -m pip install -r requirements.txt
-
+```
 ### Avviare la mini-dashboard
-### Sempre dalla stessa cartella e con l'ambiente virtuale attivo, lanciare Streamlit:
+Sempre dalla stessa cartella e con l'ambiente virtuale attivo, lanciare Streamlit:
 
+```bash
 python -m streamlit run ansaldo_inventory_dashboard.py
 ```
 
