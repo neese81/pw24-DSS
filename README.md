@@ -26,15 +26,25 @@ Creare e attivare un ambiente virtuale
   python3 -m venv .venv
   source .venv/bin/activate
 
- ### Passo 4: Spostati nella cartella del progetto e installa le librerie
+ ### Spostarsi nella cartella del progetto e installa le librerie
 Entra nella cartella in cui hai estratto i file (esempio su Windows):
 
 ```powershell
 cd C:\pw24
 ```
 
-E installa tutte le dipendenze indicate in `requirements.txt`:
+E installare tutte le dipendenze indicate in `requirements.txt`:
 
 ```bash
 python -m pip install --upgrade pip
 python -m pip install -r requirements.txt
+
+### Avviare la mini-dashboard
+Sempre dalla stessa cartella e con l'ambiente virtuale attivo, lanciare Streamlit:
+
+```bash
+python -m streamlit run ansaldo_inventory_dashboard.py
+```
+
+Dopo pochi secondi il browser si aprirà automaticamente all'indirizzo:
+**`http://localhost:8501`**
